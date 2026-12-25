@@ -1,0 +1,24 @@
+CCTV1	http://[2409:8087:5e00:24::10]:6060/200000001898/460000089800010144/
+CCTV5+	http://[2409:8087:5e00:24::10]:6060/200000001898/460000089800010202/
+CCTV13	http://[2409:8087:5e00:24::1e]:6060/000000001000/5000000011000031108
+湖南卫视	http://[2409:8087:5e00:24::1e]:6060/200000001898/460000089800010058/1.m3u8
+浙江卫视	http://[2409:8087:5e00:24::1e]:6060/200000001898/460000089800010070/1.m3u8
+CCTV-1 (1080p)	http://69.30.245.50/live/cctv1.m3u8
+CCTV-1 (1080p)	http://198.204.240.250:82/live/cctv1.m3u8
+CCTV-1 (720p)	http://74.91.26.218:82/live/cctv1hd.m3u8
+CCTV-1	https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8
+CCTV-5+ (1080p)	https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p
+CCTV-5+	https://myip.pdtvhd.com/Sports/streams/CCTV5pul.m3u8
+CCTV-13 (1080p)	http://go.bkpcp.top/mg/cctv13
+CCTV-13 (720p)	http://74.91.26.218:82/live/cctv13hd.m3u8
+浙江卫视 (1080p)	http://39.134.115.163:8080/PLTV/88888910/224/3221225703/index.m3u8
+浙江卫视 (1080p)	http://39.134.115.163:8080/PLTV/88888910/224/3221225744/index.m3u8
+浙江卫视 (1080p)	http://112.25.48.68/live/program/live/zjwshd/4000000/mnf.m3u8
+浙江卫视 (1080p)	http://183.207.248.71/cntv/live1/HD-2500k-1080P-zhejiangstv/HD-2500k-1080P-zhejiangstv
+浙江卫视 (1080p)	http://183.207.248.71/cntv/live1/zhejiangstv/zhejiangstv
+浙江卫视 (1080p)	http://183.207.249.34/PLTV/4/224/3221227393/index.m3u8
+浙江卫视 (1080p)	http://223.110.243.173/PLTV/3/224/3221227215/index.m3u8
+浙江卫视 (1080p)	http://223.110.245.143/ott.js.chinamobile.com/PLTV/3/224/3221227483/index.m3u8
+浙江卫视 (1080p)	http://223.110.245.159/ott.js.chinamobile.com/PLTV/3/224/3221227393/index.m3u8
+浙江卫视 (1080p)	http://223.110.254.210:6610/cntv/live1/zhejiangstv/zhejiangstv/1.m3u8
+浙江卫视 (576p)	http://183.207.248.71/gitv/live1/G_ZHEJIANG/G_ZHEJIANG

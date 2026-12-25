@@ -1,0 +1,15 @@
+{
+ "CCTV-1": [
+  "http://74.91.26.218:82/live/cctv1hd.m3u8",
+  "https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8"
+ ],
+ "CCTV-3": [
+  "http://74.91.26.218:82/live/cctv3hd.m3u8"
+ ],
+ "CCTV-12": [
+  "http://74.91.26.218:82/live/cctv12hd.m3u8"
+ ],
+ "CCTV-9": [
+  "http://74.91.26.218:82/live/cctv9hd.m3u8"
+ ]
+}

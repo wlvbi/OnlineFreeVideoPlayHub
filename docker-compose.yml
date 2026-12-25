@@ -1,0 +1,41 @@
+# 原来要起三个容器才能用：
+#   cfgserver   nginx:alpine      静态托管配置 + spider.jar (18100)
+#   playhub     hurryos/playhub    上游原版，没加载任何配置 (18080)
+#   playhub-fix playhub:dxNNN     实际在用的那个 (18090)
+#
+# 合并后只有一个：nginx 进了应用镜像，一个容器同时出应用和配置。
+#
+#   启动        docker compose up -d
+#   换版本      docker compose build && docker compose up -d
+#   看日志      docker compose logs -f
+#   停掉        docker compose down
+#
+# TAG 可以指定镜像标签，方便回滚：TAG=dx183 docker compose up -d
+services:
+  playhub:
+    build:
+      context: .
+    image: playhub:${TAG:-latest}
+    container_name: playhub
+    ports:
+      - "18090:18080"   # 应用
+      - "18098:18098"   # 管理端口：在线客户端 / 踢人 / 禁用只在这里放行
+      - "18100:18100"   # 配置 / spider.jar（原来的 cfgserver）
+    volumes:
+      # 必须声明成 external：不然是 <项目名>_playhub-data，会另起一个空卷，
+      # spider 的 jar 缓存和 dex 转换结果全丢。
+      - playhub-data:/opt/playhub/data
+      # 站点配置 + spider.jar，原 cfgserver 挂的就是这个目录
+      - "${CFG_DIR:-E:/FreeTV/_ext/cand}:/srv/cfg:ro"
+    environment:
+      # 关掉桥接：容器里下不到 bridge 端口，起来会因为 SSL 下载失败直接崩
+      BRIDGE_PORT: "false"
+      # 「分享链接」要把 localhost 换成宿主机的局域网地址：容器里只有 172.20.0.2，
+      # Chrome 又把 WebRTC 本机 IP 用 mDNS 掩码了，两边都算不出来，只能从外面注入。
+      # 地址写在 .env 里（HOST_LAN_IP=192.168.31.198），换网了改它再 up 一次。
+      HOST_LAN_IP: "${HOST_LAN_IP:-}"
+    restart: unless-stopped
+
+volumes:
+  playhub-data:
+    external: true

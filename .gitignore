@@ -1,0 +1,60 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+.DS_Store
+dist
+dist-ssr
+coverage
+*.local
+.cache
+
+# 忽略 libs 下所有内容
+target/**
+# 但是保留目录本身（否则下面的 ! 不生效）
+!target/
+# 不忽略你要的 jar
+!target/playhub-*.jar
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+*.tsbuildinfo
+
+.eslintcache
+
+# Cypress
+/cypress/videos/
+/cypress/screenshots/
+
+# Vitest
+__screenshots__/
+
+# Vite
+*.timestamp-*-*.mjs
+
+# JS Spider runner 把 import 本地化后的模块写在运行时文件旁边。
+# 生产上运行时文件在 .cache 里，但本地直接拿源码里的 spider 试跑时，
+# 这个目录会落在 src/main/resources/spiders/ 下，属于跑出来的东西，不该进版本库。
+__tvbox_runtime_*/
+
+# 排查用的临时产物
+.scratch/shots/
+.scratch/__pycache__/
+/shots/
+
+# 本机局域网地址（分享链接用），换台机器就不一样了，不进版本库
+.env
