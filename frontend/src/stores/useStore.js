@@ -17,7 +17,7 @@ const groupLinesCache = new Map()
 // 系统自带的配置 —— 跟平台直播源一个道理：不是用户粘进来的，所以不进历史、删不掉，
 // 在下拉里排在最前面。第一条是默认：浏览器里没存过配置地址时就加载它。
 export const BUILTIN_CONFIGS = [
-  { name: '师兄 · 本地配置', url: 'http://host.docker.internal:18100/xiaosa-huangguo.53.json' },
+  { name: '师兄 · 本地配置', url: 'http://host.docker.internal:18100/wlvbi.json' },
   { name: 'TVBox 完整配置', url: 'https://raw.githubusercontent.com/zhw350442248/tvbox-source/main/tvbox-config-full.json' },
 ]
 

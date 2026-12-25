@@ -2,7 +2,7 @@
 
 FROM node:22-bookworm-slim
 
-LABEL org.opencontainers.image.title="playhub"
+LABEL org.opencontainers.image.title="OnlineFreeVideoPlayHub"
 LABEL org.opencontainers.image.description="TVBox Web frontend/backend runtime image"
 
 # CFG_PORT：并进来的配置服务器（原 cfgserver 容器）监听端口。

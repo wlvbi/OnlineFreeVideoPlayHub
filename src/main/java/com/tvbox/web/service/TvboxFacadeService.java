@@ -186,7 +186,7 @@ public class TvboxFacadeService {
         }
 
         // jar spider 类必须串行。spider 自己的线程池是 max(2, min(4, CPU)) 且有界队列 +
-        // AbortPolicy，并发提交会被直接拒掉 —— 那样测出来的是「PlayHub 忙」而不是
+        // AbortPolicy，并发提交会被直接拒掉 —— 那样测出来的是「OnlineFreeVideoPlayHub 忙」而不是
         // 「源死了」。串行也顺带不把线程池占满，免得体检期间正常请求被拒。
         java.util.concurrent.ExecutorService serial =
                 java.util.concurrent.Executors.newSingleThreadExecutor();

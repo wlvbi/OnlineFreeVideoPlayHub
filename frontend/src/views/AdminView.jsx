@@ -332,7 +332,7 @@ export default function AdminView() {
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 4 }}>
           <Title level={3} style={{ margin: 0 }}>
             <SafetyCertificateOutlined style={{ marginRight: 8 }} />
-            PlayHub 管理
+            OnlineFreeVideoPlayHub 管理
           </Title>
           <Button icon={<ReloadOutlined />} loading={loading} onClick={load}>刷新</Button>
         </div>

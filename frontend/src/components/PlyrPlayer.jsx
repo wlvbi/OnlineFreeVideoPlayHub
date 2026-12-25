@@ -34,7 +34,7 @@ function isDashUrl(url) {
 
 // 判断一段播放地址是不是 HLS。.m3u8 有两种藏法：
 //   · 直链里明晃晃写着：https://cdn/x.m3u8
-//   · PlayHub 代理把它 base64 塞进 url= 参数：/proxy?do=hxq&type=hls&url=aHR0cHM6…
+//   · OnlineFreeVideoPlayHub 代理把它 base64 塞进 url= 参数：/proxy?do=hxq&type=hls&url=aHR0cHM6…
 //     base64 字母表里没有 `.`，字符串上一个点都找不到。
 // 只认前者会让 hls.js 完全不启动，退回 video.src 走浏览器原生 HLS ——
 // canPlayType 只回 maybe，能力残缺：同一部剧第 1 集侥幸解出来，
@@ -46,7 +46,7 @@ function isHlsUrl(url) {
   if (q < 0) return false
   try {
     const params = new URLSearchParams(u.slice(q + 1))
-    // PlayHub 自己的代理标记，说明后端正在吐清单
+    // OnlineFreeVideoPlayHub 自己的代理标记，说明后端正在吐清单
     if ((params.get('type') || '').toLowerCase() === 'hls') return true
     const inner = params.get('url')
     if (!inner) return false

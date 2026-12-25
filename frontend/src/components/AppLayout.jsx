@@ -18,6 +18,18 @@ import SettingsDrawer from './SettingsDrawer'
 const { Sider, Content, Header } = Layout
 const { Text } = Typography
 
+// 项目名（浏览器标题、侧边栏、顶栏、管理端都用它）
+const BRAND = 'OnlineFreeVideoPlayHub'
+// 侧边栏宽度按品牌名算：280 - 左右 padding 40 - 图标 36 - 间距 12 = 192px，
+// 够 16px 单行放下 BRAND；再窄名字就会从中间断成两行
+const SIDER_W = 280
+// 单行 + 省略号兜底，宁可显示成 OnlineFreeVideoPlayH… 也不要中途折行
+const BRAND_ELLIPSIS = {
+  whiteSpace: 'nowrap',
+  overflow: 'hidden',
+  textOverflow: 'ellipsis',
+}
+
 const navItems = [
   { key: '/', icon: <HomeOutlined />, label: '首页' },
   { key: '/history', icon: <HistoryOutlined />, label: '历史' },
@@ -101,7 +113,7 @@ export default function AppLayout({ children }) {
     <Layout style={{ minHeight: '100vh' }}>
       {!mobile && (
         <Sider
-          width={220}
+          width={SIDER_W}
           collapsedWidth={72}
           collapsed={collapsed}
           style={{
@@ -143,8 +155,12 @@ export default function AppLayout({ children }) {
               <PlayCircleOutlined style={{ color: '#fff', fontSize: 20 }} />
             </div>
             {!collapsed && (
-              <Text strong style={{ fontSize: 18, color: '#1a1a2e', letterSpacing: -0.5 }}>
-                PlayHub
+              <Text
+                strong
+                title={BRAND}
+                style={{ fontSize: 16, color: '#1a1a2e', letterSpacing: -0.4, flex: 1, minWidth: 0, ...BRAND_ELLIPSIS }}
+              >
+                {BRAND}
               </Text>
             )}
           </div>
@@ -210,7 +226,7 @@ export default function AppLayout({ children }) {
         </Sider>
       )}
 
-      <Layout style={{ marginLeft: mobile ? 0 : collapsed ? 72 : 220, transition: 'margin-left 0.25s ease' }}>
+      <Layout style={{ marginLeft: mobile ? 0 : collapsed ? 72 : SIDER_W, transition: 'margin-left 0.25s ease' }}>
         {mobile && (
           <Header
             style={{
@@ -240,7 +256,9 @@ export default function AppLayout({ children }) {
               >
                 <PlayCircleOutlined style={{ color: '#fff', fontSize: 18 }} />
               </div>
-              <Text strong style={{ fontSize: 16 }}>PlayHub</Text>
+              <Text strong title={BRAND} style={{ fontSize: 15, maxWidth: '46vw', ...BRAND_ELLIPSIS }}>
+                {BRAND}
+              </Text>
             </Space>
             <Space>
               {/* 窄屏没有侧边栏，分享链接只能挂在顶栏 —— 手机上也得能复制一条局域网地址 */}
@@ -254,7 +272,7 @@ export default function AppLayout({ children }) {
           <div
             style={{
               position: 'fixed',
-              left: collapsed ? 72 : 220,
+              left: collapsed ? 72 : SIDER_W,
               top: 12,
               zIndex: 101,
               transition: 'left 0.25s ease',

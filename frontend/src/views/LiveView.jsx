@@ -55,7 +55,7 @@ function programmeState(p) {
 }
 
 // 直播清单和分片几乎都不带 Access-Control-Allow-Origin，hls.js 跨源取会全挂在
-// 「加载中」。统一走 PlayHub 的 /proxy：后端拉清单时会把里面每个分片也改写成
+// 「加载中」。统一走 OnlineFreeVideoPlayHub 的 /proxy：后端拉清单时会把里面每个分片也改写成
 // /proxy?url=…，分片就变成同源请求了。
 // 有些源的地址没有 .m3u8 后缀（php?id=cctv1 这种），toProxiedUrl 的 auto 规则认不出来，
 // 这里直接补上代理；同时带上 type=hls，让 PlyrPlayer 走 hls.js 而不是 video.src。

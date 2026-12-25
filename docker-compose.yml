@@ -25,8 +25,9 @@ services:
       # 必须声明成 external：不然是 <项目名>_playhub-data，会另起一个空卷，
       # spider 的 jar 缓存和 dex 转换结果全丢。
       - playhub-data:/opt/playhub/data
-      # 站点配置 + spider.jar，原 cfgserver 挂的就是这个目录
-      - "${CFG_DIR:-E:/FreeTV/_ext/cand}:/srv/cfg:ro"
+      # 站点配置 + spider.jar，原 cfgserver 挂的就是这个目录。
+      # 默认用仓库里的 ./cand（相对 compose 文件解析），想放别处用 .env 里 CFG_DIR 覆盖
+      - "${CFG_DIR:-./cand}:/srv/cfg:ro"
     environment:
       # 关掉桥接：容器里下不到 bridge 端口，起来会因为 SSL 下载失败直接崩
       BRIDGE_PORT: "false"

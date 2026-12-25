@@ -2455,7 +2455,7 @@ public class JarSpiderService implements DisposableBean, InitializingBean {
             try {
                 URL url = jarPath.toUri().toURL();
                 // 父加载器必须用本类自己的加载器，不能用线程上下文加载器(TCCL)。
-                // 爬虫基类 com.github.catvod.crawler.Spider 由 PlayHub 提供，位于
+                // 爬虫基类 com.github.catvod.crawler.Spider 由 OnlineFreeVideoPlayHub 提供，位于
                 // BOOT-INF/classes，只有 Spring Boot 的 LaunchedURLClassLoader 能看到它。
                 // Tomcat 请求线程(io-18080-exec-*)的 TCCL 恰好就是 LaunchedURLClassLoader，
                 // 所以页面上点播一切正常；但源健康探测跑在 pool-3-thread-* 上，那些线程的
@@ -2476,11 +2476,11 @@ public class JarSpiderService implements DisposableBean, InitializingBean {
                             if (c != null) return c;
                             // Child-first for com.github.catvod.spider.Proxy: the JAR's real
                             // implementation dispatches do=<spider> to that spider's proxyLocal().
-                            // PlayHub's own stub in that package returns null unconditionally, and
+                            // OnlineFreeVideoPlayHub's own stub in that package returns null unconditionally, and
                             // because everything else here is parent-first it always shadowed the
                             // real class, so every spider that hands back a do=<...> proxy URL
                             // ended up in passthroughProxy and failed with "URI is not absolute".
-                            // Only Proxy is child-first: Init/Spider still resolve to PlayHub's
+                            // Only Proxy is child-first: Init/Spider still resolve to OnlineFreeVideoPlayHub's
                             // stubs, which is what the rest of this class expects.
                             if (PROXY_CLASS.equals(name)) {
                                 try {
@@ -3448,7 +3448,7 @@ public class JarSpiderService implements DisposableBean, InitializingBean {
      * Rewrite the URI attribute of #EXT-X-KEY / #EXT-X-MAP / #EXT-X-MEDIA tags.
      * They are comment lines, so the loop above used to pass them through untouched — but their
      * URI still points at the origin. hls.js resolves a relative URI against the manifest's own
-     * URL, and by now that URL is /proxy?url=..., so the key request lands back on PlayHub and
+     * URL, and by now that URL is /proxy?url=..., so the key request lands back on OnlineFreeVideoPlayHub and
      * 404s. Without the key an AES-128 stream has segments but cannot decode them, which shows up
      * as an endless spinner rather than an error.
      */

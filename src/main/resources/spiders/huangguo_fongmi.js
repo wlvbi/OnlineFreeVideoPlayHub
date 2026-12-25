@@ -1,8 +1,8 @@
 // huangguo_fongmi.js
-// PlayHub 内置 JS Spider（打进 jar，运行时不再从网络下载）
+// OnlineFreeVideoPlayHub 内置 JS Spider（打进 jar，运行时不再从网络下载）
 // 上游来源：_ext/huangguo/huangguo_fongmi.js（Yswag/xptv-extensions huangguo.js）
 //
-// 相对上游做的适配（PlayHub 用 Node 跑，不是 FongMi 的 QuickJS）：
+// 相对上游做的适配（OnlineFreeVideoPlayHub 用 Node 跑，不是 FongMi 的 QuickJS）：
 //   1. 去掉 `import 'assets://js/lib/crypto-js.js'`——runner 的 import 本地化不认
 //      assets:// 协议，原样交给 Node 会 "Cannot find module"。改用 Node 内置 crypto。
 //   2. getProxy(true) 在 runner 里不存在，只有 getProxyUrl()（返回 /proxy 基地址，

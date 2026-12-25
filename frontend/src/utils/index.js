@@ -161,7 +161,7 @@ export function normalizeDetail(payload, source) {
 
 // 源站 CDN 的分片几乎都不带 Access-Control-Allow-Origin（实测清单带、分片不带），
 // hls.js 直接跨源取分片会被浏览器拦掉：清单能解析、时长也对，但画面永远停在
-// 「加载中」，hls.js 还在原地反复重试同一个分片。改走 PlayHub 的 /proxy 之后，
+// 「加载中」，hls.js 还在原地反复重试同一个分片。改走 OnlineFreeVideoPlayHub 的 /proxy 之后，
 // 后端会拉清单并把里面每个分片地址也改写成 /proxy?url=…，分片就变成同源请求了。
 // 很多源的搜索接口并不做关键词过滤，返回的是热门推荐或全站列表。
 // 实测搜「21世纪大君夫人」时 9 个源回了 145 条，只有 4 条标题真的对得上。
@@ -230,8 +230,8 @@ export function toProxiedUrl(url) {
   const u = String(url || '')
   if (!/^https?:\/\//i.test(u)) return u
   // spider 返回的代理地址是它「以为」的本机地址：实测咕噜给出的是
-  // http://127.0.0.1:-1/proxy?do=…（端口靠扫 9978~10000 探测，PlayHub 跑在
-  // 18080 上探测不到，端口就成了 0/-1）。它指的就是 PlayHub 自己的 /proxy，
+  // http://127.0.0.1:-1/proxy?do=…（端口靠扫 9978~10000 探测，OnlineFreeVideoPlayHub 跑在
+  // 18080 上探测不到，端口就成了 0/-1）。它指的就是 OnlineFreeVideoPlayHub 自己的 /proxy，
   // 换成同源相对路径即可，顺带绕开容器内外的端口映射差异。
   const proxyAt = u.indexOf('/proxy?')
   if (proxyAt >= 0) return u.slice(proxyAt)

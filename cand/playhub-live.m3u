@@ -1,64 +1,96 @@
 #EXTM3U
-#EXTINF:-1 group-title="CCTV",CCTV+ 1
-https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/chunklist_w1476572233_b400000.m3u8
-#EXTINF:-1 group-title="CCTV",CCTV+ 2
-https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/chunklist_w493528174_b300000.m3u8
-#EXTINF:-1 group-title="CCTV",CCTV+ 2 [Not 24/7]
-https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/chunklist_w1411504132_b300000.m3u8
-#EXTINF:-1 group-title="CCTV",CCTV-1
-https://168.sryze.cc/163189/cctv1
-#EXTINF:-1 group-title="CCTV",CCTV-1
-https://cdn6.cc.cd/163189/cctv1
-#EXTINF:-1 group-title="CCTV",CCTV-10
-https://piccpndali.v.myalicdn.com/audio/cctv10_2.m3u8
-#EXTINF:-1 group-title="CCTV",CCTV-11
-https://piccpndali.v.myalicdn.com/audio/cctv11_2.m3u8
-#EXTINF:-1 group-title="CCTV",CCTV-12
-https://168.sryze.cc/163189/cctv12
-#EXTINF:-1 group-title="CCTV",CCTV-13
-https://10.fast.hidns.vip/163189/cctv13/video/index.php
-#EXTINF:-1 group-title="CCTV",CCTV-13
-http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
-#EXTINF:-1 group-title="CCTV",CCTV-13
-https://ldncctvwbcdcnc.v.wscdns.com/ldncctvwbcd/cdrmldcctv13_1_1080P/playlist.m3u8?wsApp=HLS
-#EXTINF:-1 group-title="CCTV",CCTV-14
-https://168.sryze.cc/163189/cctv14
-#EXTINF:-1 group-title="CCTV",CCTV-16
-https://168.sryze.cc/163189/cctv16
-#EXTINF:-1 group-title="CCTV",CCTV-16
-https://piccpndali.v.myalicdn.com/audio/cctv16_2.m3u8
-#EXTINF:-1 group-title="CCTV",CCTV-16
-https://mursor.ottiptv.cc/mcp/cctv164k.m3u8?userid=625559087&sign=c6d892216debd6da8011b9c43f4d6eaaed4108a4179b74db2866b7e172783050b9c9d1f1b8b7d06f5d418ce73ea68e339ae7e0459bb21c85de66d1177054999aa70dd604a12514128da09e692284de&auth_token=b53cabde7cf057c80eee65d5c77f0978
-#EXTINF:-1 group-title="CCTV",CCTV-17
-https://168.sryze.cc/163189/cctv17
-#EXTINF:-1 group-title="CCTV",CCTV-2
-https://168.sryze.cc/163189/cctv2
-#EXTINF:-1 group-title="CCTV",CCTV-20
-https://p2.bdstatic.com/rtmp.liveshow.lss-user.baidubce.com/live/stream_bduid_6488563992_8982723413/merged_1707497046297_88536_25144_41936.m3u8
-#EXTINF:-1 group-title="CCTV",CCTV-3
-https://168.sryze.cc/163189/cctv3
-#EXTINF:-1 group-title="CCTV",CCTV-4
-https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
-#EXTINF:-1 group-title="CCTV",CCTV-4
-https://168.sryze.cc/163189/cctv4
-#EXTINF:-1 group-title="CCTV",CCTV-4
-https://piccpndali.v.myalicdn.com/audio/cctv4_2.m3u8
-#EXTINF:-1 group-title="CCTV",CCTV-4
-https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8?bitrate=5192000&audioId=1&videoId=4
-#EXTINF:-1 group-title="CCTV",CCTV-4
-https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8?bitrate=5192000&audioId=1&videoId=4
-#EXTINF:-1 group-title="CCTV",CCTV-7
+#EXTINF:-1 group-title="CCTV",CCTV-1 综合
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV-1 综合
+ysp:cctv1
+#EXTINF:-1 group-title="CCTV",CCTV-2 财经
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV-2 财经
+ysp:cctv2
+#EXTINF:-1 group-title="CCTV",CCTV-3 综艺
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV-3 综艺
+ysp:cctv3
+#EXTINF:-1 group-title="CCTV",CCTV-4 中文国际
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV-4 中文国际
+ysp:cctv4
+#EXTINF:-1 group-title="CCTV",CCTV-5 体育
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV-5 体育
+ysp:cctv5
+#EXTINF:-1 group-title="CCTV",CCTV-5+ 体育赛事
+http://120.198.84.146:9901/tsfile/live/1005_1.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV-5+ 体育赛事
+ysp:cctv5p
+#EXTINF:-1 group-title="CCTV",CCTV-6 电影
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV-6 电影
+ysp:cctv6
+#EXTINF:-1 group-title="CCTV",CCTV-7 国防军事
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV-7 国防军事
+ysp:cctv7
+#EXTINF:-1 group-title="CCTV",CCTV-7 国防军事
 https://ldocctvwbcdtxy.liveplay.myqcloud.com/ldocctvwbcd/cdrmldcctv7_1_td.m3u8
-#EXTINF:-1 group-title="CCTV",CCTV-9
-https://168.sryze.cc/163189/cctv9
-#EXTINF:-1 group-title="CCTV",CCTV-9
-https://v4-702cae17a28d6e4f0c0002bba021d934.livehwc4.com/play.kankanlive.com/live/1698423397390920.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=169bf10ca97f4f11b6f48a200d161045
+#EXTINF:-1 group-title="CCTV",CCTV-8 电视剧
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV-8 电视剧
+ysp:cctv8
+#EXTINF:-1 group-title="CCTV",CCTV-9 纪录
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV-9 纪录
+ysp:cctv9
+#EXTINF:-1 group-title="CCTV",CCTV-10 科教
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV-10 科教
+ysp:cctv10
+#EXTINF:-1 group-title="CCTV",CCTV-11 戏曲
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV-11 戏曲
+ysp:cctv11
+#EXTINF:-1 group-title="CCTV",CCTV-12 社会与法
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV-12 社会与法
+ysp:cctv12
+#EXTINF:-1 group-title="CCTV",CCTV-13 新闻
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV-13 新闻
+ysp:cctv13
+#EXTINF:-1 group-title="CCTV",CCTV-13 新闻
+http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV-13 新闻
+https://ldncctvwbcdcnc.v.wscdns.com/ldncctvwbcd/cdrmldcctv13_1_1080P/playlist.m3u8?wsApp=HLS
+#EXTINF:-1 group-title="CCTV",CCTV-14 少儿
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV-14 少儿
+ysp:cctv14
+#EXTINF:-1 group-title="CCTV",CCTV-15 音乐
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV-15 音乐
+ysp:cctv15
+#EXTINF:-1 group-title="CCTV",CCTV-16 奥林匹克
+http://219.159.91.10:8801/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="CCTV",CCTV-16 奥林匹克
+ysp:cctv16
+#EXTINF:-1 group-title="CCTV",CCTV-17 农业农村
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV-17 农业农村
+ysp:cctv17
 #EXTINF:-1 group-title="CCTV",CCTV怀旧剧场
-https://mursor.ottiptv.cc/mcp/hjjc.m3u8?userid=625559087&sign=6761fadc478aaad97adebcc9bc57c85358c8c7f74ac3719a1ee493c7d9cbafe7f8cbe5988e7ec26598f880754c32d3e37a37fb52d15c8b7c32f18873e763c14bbc8fe448840560fe1ce062&auth_token=b53cabde7cf057c80eee65d5c77f0978
+http://173.208.212.130:8181/720p/hjjc.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV怀旧剧场
+ysp:cctvhjjc
 #EXTINF:-1 group-title="CCTV",CCTV第一剧场
-https://mursor.ottiptv.cc/mcp/dyjc.m3u8?userid=625559087&sign=b907aef75d37a3980a357a521c002ef38367d743788c3764872b57640249dc4c3ffabba9ff4a428b664bcaf7899d82e742aad9a906cbc630b8892505c49e8001ef905beac76b85cb0869c9&auth_token=b53cabde7cf057c80eee65d5c77f0978
+http://173.208.212.130:8181/720p/dyjc.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV第一剧场
+ysp:cctvdyjc
 #EXTINF:-1 group-title="CCTV",CCTV风云剧场
-https://mursor.ottiptv.cc/mcp/fyjc.m3u8?userid=625559087&sign=ec1c89ce5601a4dab9f65f7310d93a07e5cb2693357dfc281c031653ed0cc15abe1f5350616f89ba902aabcb515fdab09a8dd327c60243218e3dc0e97d08e1b1c8f22313b6b890bd44147f&auth_token=b53cabde7cf057c80eee65d5c77f0978
+http://173.208.212.130:8181/720p/fyjc.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV风云剧场
+ysp:cctvfyjc
+#EXTINF:-1 group-title="CCTV",CGTN
+ysp:cgtn
 #EXTINF:-1 group-title="CCTV",CGTN
 https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master480p.m3u8
 #EXTINF:-1 group-title="CCTV",CGTN
@@ -86,13 +118,47 @@ http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
 #EXTINF:-1 group-title="CCTV",CGTN
 https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8
 #EXTINF:-1 group-title="CCTV",CGTN
-http://45.186.106.147:8880/play/a06f/97133280.m3u8
-#EXTINF:-1 group-title="CCTV",CGTN
 https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
 #EXTINF:-1 group-title="CCTV",CGTN
 http://english-livebkali.cgtn.com/live/doccgtn_0.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV+ 1
+https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/chunklist_w1476572233_b400000.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV+ 2
+https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/chunklist_w493528174_b300000.m3u8
+#EXTINF:-1 group-title="CCTV",CCTV-20
+https://p2.bdstatic.com/rtmp.liveshow.lss-user.baidubce.com/live/stream_bduid_6488563992_8982723413/merged_1707497046297_88536_25144_41936.m3u8
+#EXTINF:-1 group-title="卫视",安徽卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ANHUI-HQ/G_ANHUI-HQ.m3u8
+#EXTINF:-1 group-title="卫视",安徽卫视
+http://221.226.51.220:50081/newlive/live/hls/36/live.m3u8
+#EXTINF:-1 group-title="卫视",安徽卫视
+ysp:ahws
+#EXTINF:-1 group-title="卫视",河北卫视
+ysp:hebws
+#EXTINF:-1 group-title="卫视",河北卫视
+https://event.pull.hebtv.com/live/live101.m3u8
+#EXTINF:-1 group-title="卫视",西藏卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIZANG/G_XIZANG.m3u8
+#EXTINF:-1 group-title="卫视",西藏卫视
+ysp:xizangws
+#EXTINF:-1 group-title="卫视",西藏卫视
+http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="卫视",延边卫视
+https://srs.iyb983.cn/video/CYS/index.m3u8
+#EXTINF:-1 group-title="卫视",浙江卫视
+ysp:zjws
+#EXTINF:-1 group-title="卫视",浙江卫视
+http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
+#EXTINF:-1 group-title="卫视",海南卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8
+#EXTINF:-1 group-title="卫视",海南卫视
+ysp:hainanws
+#EXTINF:-1 group-title="卫视",陕西卫视
+http://gxlive.snrtv.com/sx8-SD.m3u8
+#EXTINF:-1 group-title="卫视",陕西卫视
+ysp:saxws
 #EXTINF:-1 group-title="卫视",东南卫视
-http://112.29.156.197/satellitepull.cnr.cn/live/wx32fjws/playlist.m3u8?wsSession=331fa1d95f1389c09c6b4475-179799691191635&wsIPSercert=a14272c9ddb1e3c9c7aa04f0980eda66&wsBindIP=2&wsserid=1168304594325369571
+http://120.238.84.45:9901/tsfile/live/1065_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="卫视",东方卫视
 http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
 #EXTINF:-1 group-title="卫视",东方卫视4K
@@ -118,9 +184,9 @@ https://play1-qk.nmtv.cn/live/1769652018126032.m3u8
 #EXTINF:-1 group-title="卫视",凤凰卫视台
 https://cdn6.cc.cd/163189/fhzw
 #EXTINF:-1 group-title="卫视",北京卫视
-http://112.29.156.197/satellitepull.cnr.cn/live/wxbtv/playlist.m3u8?wsSession=331fa1d95f1389c09c6b4475-179799684183467&wsIPSercert=a14272c9ddb1e3c9c7aa04f0980eda66&wsBindIP=2&wsserid=1168304594325369571
+http://120.198.84.146:9901/tsfile/live/1063_1.m3u8
 #EXTINF:-1 group-title="卫视",吉林卫视
-http://112.29.156.197/satellitepull.cnr.cn/live/wxjlws/playlist.m3u8?wsSession=040fbb61c1daca8e3ed22007-179799697946745&wsIPSercert=a14272c9ddb1e3c9c7aa04f0980eda66&wsBindIP=2&wsserid=1168304594368361463
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8
 #EXTINF:-1 group-title="卫视",大湾区卫视
 https://gx.484947.xyz/PLTV/77777777/224/3221225748/index.m3u8?servicetype=1&IASHttpSessionId=RR778520250111113355399717&ispcode=1108
 #EXTINF:-1 group-title="卫视",大湾区卫视
@@ -128,7 +194,7 @@ http://mg.hmysapp.cn:177/gdtv.php?id=46
 #EXTINF:-1 group-title="卫视",安多卫视
 http://v4-b946f78ea7ebbe8e85fd2f49cb9494fb.livehwc4.com/play.kankanlive.com/live/1711956137852982.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=d50ac0318f29efbf04f712d05f83bd16
 #EXTINF:-1 group-title="卫视",山东卫视
-http://112.29.156.197/satellitepull.cnr.cn/live/wxsdws/playlist.m3u8?wsSession=c7501aab594a3cabac4db33b-179799705596124&wsIPSercert=a14272c9ddb1e3c9c7aa04f0980eda66&wsBindIP=2&wsserid=1168304594335855400
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANDONG-HQ/G_SHANDONG-HQ.m3u8
 #EXTINF:-1 group-title="卫视",山东卫视
 http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8
 #EXTINF:-1 group-title="卫视",山东教育卫视
@@ -136,37 +202,15 @@ https://tg220graurmtugyzdnc3ofaauqpbpptwzc3mzcfw1hh5rci48cmudp7s1ha5q.100ycdn.co
 #EXTINF:-1 group-title="卫视",广东卫视
 https://h5cdn3.kylintv.tv/live/gdtvhd_iphone.m3u8
 #EXTINF:-1 group-title="卫视",广东卫视
-http://112.29.156.197/satellitepull.cnr.cn/live/wxgdws/playlist.m3u8?wsSession=d865fcef880ed9e41b116416-179799678311336&wsIPSercert=a14272c9ddb1e3c9c7aa04f0980eda66&wsBindIP=2&wsserid=1168304594357875634
-#EXTINF:-1 group-title="卫视",广东卫视
 http://mg.hmysapp.cn:177/gdtv.php?id=43
+#EXTINF:-1 group-title="卫视",广西卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGXI-HQ/G_GUANGXI-HQ.m3u8
 #EXTINF:-1 group-title="卫视",广西卫视
 https://hlscdn.liangtv.cn/live/de0f97348eb84f62aa6b7d8cf0430770/dd505d87880c478f901f38560ca4d4e6-1.m3u8
 #EXTINF:-1 group-title="卫视",广西卫视
 https://hlscdn.liangtv.cn/live/0c4ef3a44b934cacb8b47121dfada66c/d7e04258157b480dae53883cc6f8123b-1.m3u8
-#EXTINF:-1 group-title="卫视",延边卫视
-http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
 #EXTINF:-1 group-title="卫视",河南卫视
-http://112.29.156.197/satellitepull.cnr.cn/live/wxhnws/playlist.m3u8?wsSession=040fbb61c1daca8e3ed22007-179799697359024&wsIPSercert=a14272c9ddb1e3c9c7aa04f0980eda66&wsBindIP=2&wsserid=1168304594368361463
-#EXTINF:-1 group-title="卫视",浙江卫视
-http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
-#EXTINF:-1 group-title="卫视",浙江卫视
-http://ali-xwl.cztv.com/live/channel01720Plxw.m3u8
-#EXTINF:-1 group-title="卫视",浙江卫视
-http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
-#EXTINF:-1 group-title="卫视",浙江卫视
-https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
-#EXTINF:-1 group-title="卫视",浙江卫视
-http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
-#EXTINF:-1 group-title="卫视",浙江卫视
-http://l.cztvcloud.com/channels/lantian/SXpinghu3/720p.m3u8
-#EXTINF:-1 group-title="卫视",浙江卫视
-http://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8
-#EXTINF:-1 group-title="卫视",浙江卫视
-http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8
-#EXTINF:-1 group-title="卫视",浙江卫视
-https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8?
-#EXTINF:-1 group-title="卫视",浙江卫视
-https://ali-xwl.cztv.com/live/channel4k2160p.m3u8
+http://39.165.39.49:19901/tsfile/live/1105_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="卫视",浙江卫视4K
 http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 #EXTINF:-1 group-title="卫视",海峡卫视
@@ -186,8 +230,8 @@ https://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02
 #EXTINF:-1 group-title="卫视",澳门卫视
 https://cdn6.cc.cd/163189/as
 #EXTINF:-1 group-title="卫视",甘肃卫视
-http://112.29.156.197/satellitepull.cnr.cn/live/wxgsws/playlist.m3u8?wsSession=d865fcef880ed9e41b116416-179799692260563&wsIPSercert=a14272c9ddb1e3c9c7aa04f0980eda66&wsBindIP=2&wsserid=1168304594357875634
+https://live.gstv.com.cn/live/oxfhvoy.m3u8
 #EXTINF:-1 group-title="卫视",香港卫视
-https://piccpndali.v.myalicdn.com/audio/xianggangweishi_2.m3u8
+https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8
 #EXTINF:-1 group-title="卫视",黑龙江卫视
 http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8
