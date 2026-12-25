@@ -30,10 +30,19 @@ const BRAND_ELLIPSIS = {
   textOverflow: 'ellipsis',
 }
 
+// 菜单里只留「观看记录」一个入口（侧边栏底部），它和 /history 是同一个页面，
+// 上面再放一个「历史」就成了两个入口指向同一处
 const navItems = [
   { key: '/', icon: <HomeOutlined />, label: '首页' },
-  { key: '/history', icon: <HistoryOutlined />, label: '历史' },
   { key: '/live', icon: <VideoCameraOutlined />, label: '直播' },
+]
+
+// 手机上没有侧边栏，底部栏是唯一导航 —— 观看记录必须挂在上面，
+// 否则去掉「历史」之后手机就再也进不去历史页了
+const mobileTabs = [
+  navItems[0],
+  { key: '/history', icon: <HistoryOutlined />, label: '观看记录' },
+  navItems[1],
 ]
 
 export default function AppLayout({ children }) {
@@ -313,7 +322,7 @@ export default function AppLayout({ children }) {
               zIndex: 100,
             }}
           >
-            {navItems.map((item) => (
+            {mobileTabs.map((item) => (
               <div
                 key={item.key}
                 onClick={() => navigate(item.key)}

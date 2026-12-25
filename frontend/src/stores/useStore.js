@@ -1028,6 +1028,15 @@ export const useStore = create((set, get) => ({
     })
   },
 
+  // 删单条记录。匹配键必须和 upsertHistory 用的 groupKey 一致，
+  // 否则「按剧一条」的分组记录删不掉。
+  removeHistory(entry) {
+    const key = groupKey(entry)
+    const list = get().history.filter((h) => groupKey(h) !== key)
+    set({ history: list })
+    saveLS(configHistoryKey(get().configUrl), list)
+  },
+
   clearHistory() {
     set({ history: [] })
     saveLS(configHistoryKey(get().configUrl), [])

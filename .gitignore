@@ -54,7 +54,8 @@ __tvbox_runtime_*/
 # 排查用的临时产物
 .scratch/shots/
 .scratch/__pycache__/
-/shots/
+# 排查用的临时截图（. 开头，表示不进版本库）
+/.shots/
 
 # 本机局域网地址（分享链接用），换台机器就不一样了，不进版本库
 .env

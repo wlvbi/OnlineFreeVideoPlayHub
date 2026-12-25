@@ -1,6 +1,6 @@
 import React, { useCallback } from 'react'
 import { Typography, Button, Empty, Popconfirm, Space } from 'antd'
-import { DeleteOutlined, HistoryOutlined, PlayCircleOutlined } from '@ant-design/icons'
+import { DeleteOutlined, HistoryOutlined, PlayCircleOutlined, CloseOutlined } from '@ant-design/icons'
 import { motion } from 'framer-motion'
 import { useNavigate } from 'react-router-dom'
 import { useStore } from '../stores/useStore'
@@ -19,6 +19,7 @@ export default function HistoryView() {
   const navigate = useNavigate()
   const history = useStore((s) => s.history)
   const clearHistory = useStore((s) => s.clearHistory)
+  const removeHistory = useStore((s) => s.removeHistory)
 
   const handleClick = useCallback(
     (entry) => {
@@ -160,6 +161,27 @@ export default function HistoryView() {
                       {entry.sources.length}源
                     </span>
                   )}
+                  {/* 单条删除：整张卡片的点击是进播放/详情，这里必须把冒泡拦掉 */}
+                  <span
+                    onClick={(e) => e.stopPropagation()}
+                    style={{ position: 'absolute', top: 8, right: 8, zIndex: 2 }}
+                  >
+                    <Popconfirm
+                      title="删除这条观看记录？"
+                      onConfirm={() => removeHistory(entry)}
+                      okText="删除"
+                      cancelText="取消"
+                      okButtonProps={{ danger: true }}
+                    >
+                      <Button
+                        shape="circle"
+                        size="small"
+                        aria-label="删除这条观看记录"
+                        icon={<CloseOutlined style={{ fontSize: 12 }} />}
+                        style={{ boxShadow: '0 1px 4px rgba(0,0,0,0.3)' }}
+                      />
+                    </Popconfirm>
+                  </span>
                 </div>
                 <div style={{ padding: '12px 16px' }}>
                   <Text strong ellipsis style={{ display: 'block', fontSize: 14, marginBottom: 4 }}>
